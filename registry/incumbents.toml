@@ -2576,3 +2576,23 @@ maker = "Winstep"
 aliases = ["Nexus Dock", "Nexus"]
 apps = ["Nexus", "Winstep Nexus"]
 os = ["windows"]
+
+[[incumbent]]
+id = "sumatrapdf"
+name = "SumatraPDF"
+aliases = ["Sumatra PDF", "Sumatra"]
+apps = ["SumatraPDF"]
+os = ["windows"]
+
+[[incumbent]]
+id = "pdfgear"
+name = "PDFgear"
+aliases = ["PDF Gear"]
+apps = ["PDFgear"]
+
+[[incumbent]]
+id = "calibre"
+name = "Calibre"
+aliases = ["calibre e-book management", "Calibre E-book viewer"]
+commands = ["calibre", "ebook-viewer"]
+apps = ["Calibre", "calibre"]
